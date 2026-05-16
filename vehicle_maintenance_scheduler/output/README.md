@@ -1,0 +1,1 @@
+Place API response screenshots and output screenshots here.
